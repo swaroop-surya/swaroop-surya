@@ -1,5 +1,5 @@
 # 💫 About Me:
-wanna be artist<br>
+WANNA BE  artist<br>
 
 
 ## 🌐 Socials:
