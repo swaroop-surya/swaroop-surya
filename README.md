@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on SIH<br>
+wanna be artist<br>
 
 
 ## 🌐 Socials:
